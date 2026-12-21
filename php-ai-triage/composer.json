@@ -1,0 +1,16 @@
+{
+  "name": "arsenanay/php-ai-triage",
+  "description": "Production-style PHP 8.4 async webhook, queue worker, and structured AI triage pipeline with SQLite WAL persistence.",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-pdo_sqlite": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
