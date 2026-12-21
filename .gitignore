@@ -6,3 +6,4 @@
 **/*.db-shm
 **/*.sqlite*
 .env
+agency-outreach.md
