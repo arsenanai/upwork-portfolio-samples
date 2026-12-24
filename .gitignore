@@ -7,3 +7,6 @@
 **/*.sqlite*
 .env
 agency-outreach.md
+AGENTS.md
+AGENT_PREFERENCES.md
+UPWORK_ROADMAP.md
